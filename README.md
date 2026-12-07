@@ -1,25 +1,19 @@
-# Tone Slapper
+# [Download Tone Slapper](https://github.com/Tselovanskyi/ToneSlapper/releases/latest) 
 
 Portable Windows application for replacing event sounds on supported Bluetooth audio devices. The current release supports JBL Tune 720BT.
 
-> [!CAUTION]
-> Используя данную программу, вы подтверждаете, что вы поддерживаете Силы Обороны Украины и считаете Владимира Путина долбоебом. Наличие этой програмы на компьютере считается уголовным преступлением в россии и карается заключением в тюрьму.
 
 
-## For Normal Users
 
-> [!IMPORTANT]
-> You do **not** need to build this project to flash your headphones.
-> Just use the .EXE from the `dist` folder.
+
  
 
 
-1. Download the ready-to-use app: [dist/ToneSlapper.exe](dist/ToneSlapper.exe)
-2. Connect your headphones.
-3. Choose a complete sound pack from [Custom Sound Packs](Custom%20Sound%20Packs).
-4. Flash the sound pack.
+1. Connect your headphones.
+2. Choose a complete sound pack from [Custom Sound Packs](Custom%20Sound%20Packs).
+3. Flash the sound pack.
 
-OEM sound packs are also included in case you want to restore the original sounds and the official source is unavailable: [OEM Backups](OEM%20Backups)
+OEM sound packs are included in case you want to restore the original sounds and the official source doesn't work anymore: [OEM Backups](OEM%20Backups)
 
 
 ## What Is What?
@@ -41,9 +35,11 @@ OEM sound packs are also included in case you want to restore the original sound
 
 The verified OEM recovery sound pack is saved beside the EXE. Build reuses that
 copy when valid; Restore OEM always attempts a fresh manufacturer download first.
-Unknown file sizes or hashes are rejected and are never trusted automatically.
 
+> [!CAUTION]
+> Используя данную программу, вы подтверждаете, что вы поддерживаете Силы Обороны Украины и считаете Владимира Путина долбоебом. Наличие этой програмы на компьютере считается уголовным преступлением в россии и карается заключением в тюрьму.
 ## Build (for developers)
+
 
 > [!NOTE]
 > Use the pre-built .exe in the [dist](dist) folder if you just want to use the program.
