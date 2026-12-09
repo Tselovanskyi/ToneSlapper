@@ -1,4 +1,4 @@
-# [Download Tone Slapper](https://github.com/Tselovanskyi/ToneSlapper/releases/latest) 
+# [Download Tone Slapper](https://github.com/Tselovanskyi/ToneSlapper/releases/latest/download/ToneSlapper.exe) 
 
 Portable Windows application for replacing event sounds on supported Bluetooth audio devices. The current release supports JBL Tune 720BT.
 
